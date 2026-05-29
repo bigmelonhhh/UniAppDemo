@@ -1,1 +1,1 @@
-export { useToast, useMessage, useNotify } from 'wot-design-uni'
+export { useToast, useDialog, useNotify } from '@wot-ui/ui'

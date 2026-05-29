@@ -31,14 +31,14 @@
             <text class="order-time">
               {{ order.time }}
             </text>
-            <wd-button size="small" type="primary" plain @click="onOrderDetail(order)">
+            <wd-button size="small" type="primary" variant="plain" @click="onOrderDetail(order)">
               查看详情
             </wd-button>
           </view>
         </wd-card>
       </view>
 
-      <wd-status-tip v-else image="content" tip="暂无订单" />
+      <wd-empty v-else type="content" description="暂无订单" />
 
       <!-- 加载更多 -->
       <wd-loadmore :state="loadState" />

@@ -29,7 +29,7 @@
       </wd-cell-group>
 
       <view class="logout-wrapper">
-        <wd-button type="danger" plain block @click="onLogout"> 退出登录 </wd-button>
+        <wd-button type="danger" variant="plain" block @click="onLogout"> 退出登录 </wd-button>
       </view>
     </view>
   </wd-config-provider>

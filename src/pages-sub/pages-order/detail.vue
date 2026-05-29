@@ -20,7 +20,7 @@
           <template #value>
             <view class="tracking-no">
               <text>SF1234567890</text>
-              <wd-button size="small" plain @click="copyTracking"> 复制 </wd-button>
+              <wd-button size="small" variant="plain" @click="copyTracking"> 复制 </wd-button>
             </view>
           </template>
         </wd-cell>
