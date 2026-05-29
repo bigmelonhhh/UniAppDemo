@@ -1,0 +1,24 @@
+export const HTTP_STATUS = {
+  SUCCESS: 200,
+  CREATED: 201,
+  BAD_REQUEST: 400,
+  UNAUTHORIZED: 401,
+  FORBIDDEN: 403,
+  NOT_FOUND: 404,
+  SERVER_ERROR: 500,
+} as const
+
+export const BIZ_CODE = {
+  SUCCESS: 0,
+  TOKEN_EXPIRED: 10001,
+  TOKEN_INVALID: 10002,
+  USER_NOT_EXIST: 20001,
+  PERMISSION_DENIED: 30001,
+} as const
+
+export const BIZ_CODE_MESSAGE: Record<number, string> = {
+  [BIZ_CODE.TOKEN_EXPIRED]: '登录已过期，请重新登录',
+  [BIZ_CODE.TOKEN_INVALID]: '登录状态无效',
+  [BIZ_CODE.USER_NOT_EXIST]: '用户不存在',
+  [BIZ_CODE.PERMISSION_DENIED]: '没有操作权限',
+}

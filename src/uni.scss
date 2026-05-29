@@ -1,0 +1,60 @@
+/* ========== Wot Design Uni 主题变量覆盖 ========== */
+page {
+  /* 主题色 */
+  --wot-color-theme: #1677ff;
+  --wot-color-success: #52c41a;
+  --wot-color-warning: #faad14;
+  --wot-color-danger: #ff4d4f;
+  --wot-color-info: #909399;
+  --wot-color-purple: #722ed1;
+  --wot-color-yellow: #facc15;
+  --wot-color-blue: #2bb3ed;
+
+  /* 背景 / 分割线 */
+  --wot-color-bg: #f5f6fa;
+  --wot-color-border: #e5e7eb;
+  --wot-color-border-light: #ebedf0;
+
+  /* 文字 */
+  --wot-color-title: #1a1a1a;
+  --wot-color-content: #262626;
+  --wot-color-secondary: #595959;
+  --wot-color-aid: #8c8c8c;
+  --wot-color-tip: #bfbfbf;
+  --wot-font-gray-1: rgba(0, 0, 0, 0.9);
+  --wot-font-gray-2: rgba(0, 0, 0, 0.6);
+  --wot-font-gray-3: rgba(0, 0, 0, 0.4);
+  --wot-font-gray-4: rgba(0, 0, 0, 0.26);
+
+  /* 圆角 */
+  --wot-cell-group-insert-radius: 12rpx;
+  --wot-button-large-radius: 12rpx;
+  --wot-button-medium-radius: 8rpx;
+  --wot-card-radius: 16rpx;
+  --wot-tag-round-radius: 20rpx;
+}
+
+/* uni-app 运行时变量（uni-ui 等官方组件使用） */
+$uni-color-primary: #1677ff;
+$uni-color-success: #52c41a;
+$uni-color-warning: #faad14;
+$uni-color-error: #ff4d4f;
+$uni-color-info: #909399;
+
+$uni-bg-color: #f5f6fa;
+$uni-bg-color-grey: #f0f0f0;
+$uni-bg-color-hover: #f1f1f1;
+$uni-bg-color-mask: rgba(0, 0, 0, 0.4);
+
+$uni-text-color: #1a1a1a;
+$uni-text-color-grey: #909399;
+$uni-text-color-placeholder: #bfbfbf;
+
+$uni-font-size-sm: 24rpx;
+$uni-font-size-base: 28rpx;
+$uni-font-size-lg: 32rpx;
+
+$uni-border-color: #e5e7eb;
+$uni-spacing-row-sm: 10rpx;
+$uni-spacing-row-base: 20rpx;
+$uni-spacing-row-lg: 30rpx;
